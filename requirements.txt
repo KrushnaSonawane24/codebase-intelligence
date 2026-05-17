@@ -1,0 +1,10 @@
+entence-transformers
+langchian   
+lammaindex
+fastapi
+uvicorn
+pydantic
+pytest
+pytest-asyncio
+pytest-cov
+
